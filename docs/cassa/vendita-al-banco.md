@@ -46,6 +46,8 @@ ditta).
 - Per incassare con la carta sul terminale, con la cassa automatica o per emettere lo scontrino
   servono le periferiche configurate in [Impostazioni](impostazioni.md) (**Pagamento con carta**,
   **Cassa automatica**, **Stampante fiscale**).
+- Per vendere con il **lettore di codici a barre**: un lettore collegato alla cassa, programmato
+  come tastiera con il suffisso **Invio**. Per i Gratta e Vinci vedi [Gratta e Vinci](gratta-e-vinci.md).
 
 ## La schermata
 
@@ -80,6 +82,7 @@ Quante tessere stanno in una pagina dipende dalla grandezza dello schermo.
 | Pastiglia dell'ordine (accanto a **ARTICOLI** e a **CATEGORIE**) | Cambia l'ordine in cui vedi le tessere, a ogni tocco: **POSIZIONE**, **NOME**, **PREZZO**, **MODIFICA** (per le categorie manca **PREZZO**). Non sposta niente in archivio: cambia solo la vista su questa cassa, che se la ricorda. Quando non è **POSIZIONE** la pastiglia è evidenziata. |
 | **CATEGORIE** | **PREFERITI**, **IN EVIDENZA** e le categorie merceologiche segnate per il banco, con il numero di articoli. All'apertura è scelta **PREFERITI** se contiene articoli, altrimenti la prima categoria. |
 | **TOTALE** | Somma delle righe del carrello, escluse quelle stornate. |
+| **VINCITE** | Sotto il **TOTALE**, in verde, solo se ci sono vincite dei Gratta e Vinci in attesa sulla vendita: l'incasso le conta come contanti dati dal cliente. Toccala per riaprire **PAGA VINCITE**. Vedi [Gratta e Vinci](gratta-e-vinci.md). |
 | **CARRELLO** | Una riga per articolo battuto: quantità (o chili, per gli articoli a peso), descrizione, importo. Sotto la descrizione possono comparire **OMAGGIO -x,xx** (in verde), **STORNATA** (in rosso) e le varianti attaccate, con il loro sovrapprezzo. |
 | Riga di battuta | Mostra in grande l'importo digitato sul tastierino. A sinistra può comparire il moltiplicatore (**3 ×**) impostato con **PER**, e il prezzo che aspetta il prossimo articolo (**€ 2,50 al prossimo**). |
 
@@ -88,6 +91,7 @@ Quante tessere stanno in una pagina dipende dalla grandezza dello schermo.
 | Comando | Effetto |
 |---|---|
 | Tocco su una tessera articolo | Aggiunge l'articolo al carrello, al prezzo di listino (o al prezzo impostato con **CAMBIA PREZZO**, o moltiplicato per **PER**). Se l'articolo è venduto a peso si apre prima il tastierino del peso. |
+| Codice passato sotto il lettore | Vende l'articolo: un Gratta e Vinci (il gioco del biglietto, vedi [Gratta e Vinci](gratta-e-vinci.md)), l'articolo con quel codice o l'articolo con quel codice a barre. Con una finestra aperta (incasso, ricerca, peso, funzioni, prezzo libero, intensità della variante) o durante **SPOSTA** il codice letto si ignora; con **PAGA VINCITE** aperta il biglietto è una vincita da pagare. |
 | Tocco su una categoria | Mostra gli articoli di quella categoria. |
 | **▲ ▼** | Pagina precedente e successiva delle tessere articolo o delle categorie. |
 | Tocco su una riga del carrello | Seleziona la riga (bordo arancione) e mostra sotto i suoi quattro tasti. |
@@ -119,6 +123,8 @@ Quante tessere stanno in una pagina dipende dalla grandezza dello schermo.
 | **OMAGGIO** | Offre la riga selezionata (la riga va a zero e mostra **OMAGGIO**); sulla riga già in omaggio, lo toglie. Serve il permesso **Puo' applicare sconti**. |
 | **STORNO RIGA** | Storna la riga selezionata: resta a video come **STORNATA** ma non conta nel totale. Serve il permesso **Puo' stornare righe**. |
 | **CORREGGI PESO** | Riapre il tastierino del peso sulla riga a peso selezionata. |
+| **GUIDA** | Apre la guida di questa schermata. |
+| **PAGA VINCITE** | Apre la finestra **Paga vincite** dei Gratta e Vinci: vedi [Gratta e Vinci](gratta-e-vinci.md). |
 | **Chiudi** | Chiude la finestra. |
 
 ### Prezzo libero
@@ -152,7 +158,8 @@ versione ridotta:
 |---|---|
 | **Incasso** e importo | Il totale da incassare. |
 | **CONTANTI**, **CARTA**, **BANCOMAT**, **BUONI PASTO**, **CREDITO** | Toccare il pulsante mette in quel campo l'importo che manca: al banco di solito basta un tocco. Il campo accanto resta scrivibile per i pagamenti misti. Dopo che la carta è passata, o la cassa automatica ha incassato, o lo scontrino è uscito, gli importi non si cambiano più. |
-| **Mancano € x,xx** / **Resto € x,xx** | Quanto manca a coprire il totale, o il resto da dare. |
+| **Vincite** | Solo con vincite dei Gratta e Vinci in attesa: il loro importo, in verde, contato come contanti dati dal cliente. Vedi [Gratta e Vinci](gratta-e-vinci.md#pagare-una-vincita-e-vendere-nella-stessa-operazione). |
+| **Mancano € x,xx** / **Resto € x,xx** | Quanto manca a coprire il totale, o il resto da dare (vincite comprese). |
 | **Cassa automatica** | Compare solo se questa cassa ha una cassa automatica scelta in Impostazioni. La spunta dice se usarla; sotto: **Solo contanti**, **Contanti e carta** o **Spenta**. |
 | **Documento**: **Scontrino** / **Fattura** / **Camera** | Il documento da emettere. **Camera** compare solo con il collegamento all'hotel attivo. Con **Fattura** compare il campo del cliente (**Scegli il cliente**), con **Camera** quello della camera (**Scegli la camera**). |
 | **Annulla** | Chiude la finestra. La vendita resta com'è, con le sue righe. |
@@ -173,6 +180,14 @@ Nella finestra **Incasso** non ci sono lo sconto e l'abbuono della schermata del
 5. Lascia **Scontrino** come documento e tocca **SCONTRINO**.
 6. Lo scontrino esce sulla stampante fiscale; la finestra si chiude e il carrello si svuota,
    pronto per il cliente successivo.
+
+### Vendere con il lettore di codici a barre
+
+1. Con il carrello a video e nessuna finestra aperta, passa il prodotto sotto il lettore.
+2. La cassa cerca prima un Gratta e Vinci, poi un articolo con quel codice, poi un articolo con quel
+   codice a barre, fra quelli che si vedono al banco.
+3. Nel carrello compare la riga dell'articolo, come se avessi toccato la sua tessera. Un Gratta e
+   Vinci fa una riga per biglietto: vedi [Gratta e Vinci](gratta-e-vinci.md#vendere-un-gratta-e-vinci).
 
 ### Battere più pezzi dello stesso articolo
 
@@ -249,6 +264,10 @@ Lo stesso vale per le categorie. Il nuovo ordine è salvato in archivio e vale p
 | *Le tessere si spostano dentro una categoria: scegline una qui sotto. L'ordine di PREFERITI e IN EVIDENZA si imposta dalla scheda dell'articolo.* | **SPOSTA** usato su PREFERITI o IN EVIDENZA. | Scegli una categoria merceologica, oppure imposta le posizioni sulla scheda dell'articolo. |
 | *PREFERITI e IN EVIDENZA stanno sempre in testa: non si spostano.* | Si è provato a spostare una delle due tessere fisse. | — |
 | *Non c'e' niente da incassare: batti prima gli articoli.* | **INCASSA** con il carrello vuoto. | Batti gli articoli. |
+| *Codice … non trovato* | Il codice letto non è né un articolo né un codice a barre conosciuto. | Batti l'articolo con la sua tessera e controlla il codice a barre nell'anagrafica. |
+| *Codice … non trovato al banco: e' il barcode dell'articolo …, che non e' in una categoria con «RistoFacile» acceso.* | Il codice a barre è di un articolo che al banco non si vede. | Accendi **RistoFacile** sulla sua categoria in [Tabelle di base](tabelle-di-base.md). |
+| *Il codice … non si e' potuto cercare fra i barcode.* / *Il codice … non e' stato venduto.* | Il servizio non ha risposto, o la riga non si è registrata. | Controlla la connessione e ripassa il codice. |
+| *Paga o togli prima le vincite* | **SOSPENDI** con vincite dei Gratta e Vinci in attesa. | Vedi [Gratta e Vinci](gratta-e-vinci.md). |
 | *La vendita che avevi aperto e' stata incassata da un'altra cassa. …* | Un'altra cassa ha ripreso e incassato questa vendita. | Niente: la schermata si azzera, le righe sono già pagate. |
 | *Un'altra cassa ha buttato la vendita che avevi aperto: …* (**Rimetti** / **Azzera**) | Un'altra cassa ha buttato la vendita mentre la stavi battendo. | **Rimetti** riporta le righe su una vendita nuova; **Azzera** le lascia perdere. |
 | *Il prezzo della riga non e' stato cambiato.*, *Quantita' non aggiornata.*, *Riga non rimossa.*, *"…" non e' stato registrato.* | Il servizio non ha registrato la modifica. | Controlla la connessione e ripeti. |
@@ -291,6 +310,7 @@ automatica, stampante fiscale, fattura) vedi [Conto](conto.md).
 
 - [Mappa della sala](mappa-sala.md)
 - [Conto](conto.md)
+- [Gratta e Vinci](gratta-e-vinci.md)
 - [Storico conti](storico-conti.md)
 - [Tabelle di base](tabelle-di-base.md)
 - [Articoli](articoli.md)

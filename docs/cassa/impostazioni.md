@@ -383,6 +383,13 @@ lo stesso numero; dare un numero diverso a ciascuna serve a distinguerle sulle r
 Al momento si gestiscono solo i terminali POS standard collegati in rete; i POS in cloud (per
 esempio SumUp) non si configurano da qui.
 
+Nello stesso pannello c'è il riquadro **Gratta e Vinci**, che non riguarda il POS: *Importi dei
+tasti vincite: i tasti della finestra PAGA VINCITE del banco, separati da punto e virgola, con la
+virgola per i decimali (es. 1;2;5;10;2,50).* Scrivi gli importi e tocca **Salva**: compare *Importi
+dei tasti vincite salvati su questa cassa.* Gli importi non validi o sopra i 500 euro si scartano,
+gli altri si ordinano; vuoto = gli importi predefiniti (1, 2, 3, 5, 10, 15, 20, 25, 30, 50, 100,
+200, 250, 500). Vale solo per questa cassa. Vedi [Gratta e Vinci](gratta-e-vinci.md).
+
 ### Cassa automatica
 
 ![Cassa automatica](../assets/img/cassa/impostazioni-cassa-automatica.png)
@@ -648,7 +655,8 @@ Il riepilogo degli incassi del giorno, di tutto il locale, e la conta del casset
 |---|---|
 | **Incassato** | Il totale incassato, con *N conti · N coperti*, e sotto il totale per ogni forma di pagamento. |
 | **Fondo cassa** | Il fondo lasciato nel cassetto. Si propone quello dell'ultima chiusura cassa (degli ultimi 60 giorni), altrimenti zero. |
-| **Atteso nel cassetto** | Fondo più contanti incassati; sotto: *fondo + contanti incassati (€ …)*. |
+| **Vincite pagate** | Solo se nella giornata sono state pagate vincite dei [Gratta e Vinci](gratta-e-vinci.md): il loro totale, in negativo. Sono contanti usciti dal cassetto. |
+| **Atteso nel cassetto** | Fondo più contanti incassati, meno le vincite pagate; sotto: *fondo + contanti incassati (€ …)*, oppure *fondo + contanti incassati (€ …) − vincite pagate (€ …)*. |
 | **Contanti contati** | Obbligatorio: i contanti che hai contato nel cassetto. |
 | Differenza | Sotto la conta: *Eccedenza € …*, *Ammanco € …* oppure *Cassa in pari*. |
 | Riga dello stato | *Conta il cassetto e scrivi i contanti.* prima; *Chiusa alle 23:40 da …* dopo, con il nome dell'operatore in turno che ha chiuso. Dopo una correzione: *Corretta alle 23:55 da …. Motivo: ….* Chiusa la cassa, **Fondo cassa** e **Contanti contati** si modificano solo con **Correggi cassa**. |
@@ -694,7 +702,7 @@ stampante adesso, non quel giorno.*
     - **Non lo so**: la Z non si rifà e la stampante resta **NON CHIUSA**; la domanda torna al
       tocco successivo.
 7. Appena la cassa si chiude, il riepilogo della chiusura cassa (incassi per pagamento, per
-   documento e per operatore, fondo, contanti, atteso, contati, eccedenza o ammanco) esce sulla
+   documento e per operatore, fondo, contanti, vincite pagate, atteso, contati, eccedenza o ammanco) esce sulla
    [stampante di cassa](#stampante-di-cassa) di questa postazione.
 
 **Correggere la chiusura cassa**

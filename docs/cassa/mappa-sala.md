@@ -121,7 +121,7 @@ manda in cucina.
 | **Chiamate** | Apre le [Chiamate](chiamate.md): i numeri degli ordini da ritirare al banco, in preparazione e pronti, e l'indirizzo del monitor in sala. C'è solo quando i kiosk sono accesi e hanno la licenza. |
 | **Kiosk** / **Kiosk · N** | Apre gli [Ordini dal kiosk](ordini-kiosk.md). |
 | **Tocco sul tavolo del kiosk** | Apre gli [Ordini dal kiosk](ordini-kiosk.md): non apre mai una comanda, nemmeno se il tavolo è anche quello dell'asporto. Sul palmare dice *Gli ordini del kiosk si gestiscono dalla cassa*. |
-| QR del promemoria del kiosk sotto il lettore | Apre gli [Ordini dal kiosk](ordini-kiosk.md) con quell'ordine in cima. Il lettore si ascolta anche durante Sposta, Unisci o Separa; al banco no. |
+| QR del promemoria del kiosk sotto il lettore | Apre gli [Ordini dal kiosk](ordini-kiosk.md) con quell'ordine in cima. Il lettore si ascolta anche durante Sposta, Unisci o Separa; al banco no (lì il lettore vende articoli e [Gratta e Vinci](gratta-e-vinci.md)). |
 | **Prenotazioni** | Apre le [Prenotazioni](prenotazioni.md). |
 | **Messaggi** | Apre i [Messaggi alla cucina](messaggi.md). |
 

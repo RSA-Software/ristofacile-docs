@@ -92,6 +92,16 @@ serve un cliente con i dati che la fattura elettronica richiede. La emette il se
 usare la stampante fiscale; la trasmissione all'Agenzia delle Entrate va accesa ogni volta con
 **Invia all'Agenzia**. Le fatture emesse si ritrovano in [Fatture](../cassa/fatture.md).
 
+## G
+
+### Gratta e Vinci
+
+Il biglietto della lotteria istantanea venduto in tabaccheria. Al banco la cassa lo vende leggendo
+il codice del biglietto con il lettore (le prime 4 cifre sono il gioco, cioè il codice
+dell'articolo) e ne paga le vincite con **FUNZIONI** ▸ **PAGA VINCITE**. La vincita vale come
+contanti dati dal cliente, non entra nello scontrino e sul registratore diventa un **prelievo**.
+Vedi [Gratta e Vinci](../cassa/gratta-e-vinci.md).
+
 ## L
 
 ### Licenza digitale

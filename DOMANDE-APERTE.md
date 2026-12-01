@@ -1,7 +1,7 @@
 # Domande aperte del manuale RistoFacile
 
 Elenco generato da tutti i marcatori `DA VERIFICARE` presenti nelle schede.
-Aggiornato al 2026-11-24 — **7 domande** su 3 pagine.
+Aggiornato al 2026-12-01 — **7 domande** su 3 pagine.
 
 Ogni voce corrisponde a un commento HTML dentro la pagina indicata, alla riga
 indicata: rispondendo alla domanda, la correzione va fatta nella pagina e il
@@ -21,9 +21,9 @@ marcatore va tolto. Per rigenerare questo elenco:
 
 `docs/cassa/impostazioni.md`
 
-- [ ] riga 428: CashDro provata solo con una macchina finta; su una macchina vera vanno confermati annullo, ripresa dopo un riavvio e certificato (se cambia a ogni riavvio, l'impronta va lasciata vuota).
-- [ ] riga 430: Cashmatic provata solo con il simulatore CTS_REST di Cashmatic; su una macchina vera vanno confermati ricarica (il simulatore non conta il denaro caricato) e certificato.
-- [ ] riga 435: Cashlogy provata solo con un Connector finto; su una macchina vera vanno confermati il formato delle risposte e il riavvio del Connector.
+- [ ] riga 435: CashDro provata solo con una macchina finta; su una macchina vera vanno confermati annullo, ripresa dopo un riavvio e certificato (se cambia a ogni riavvio, l'impronta va lasciata vuota).
+- [ ] riga 437: Cashmatic provata solo con il simulatore CTS_REST di Cashmatic; su una macchina vera vanno confermati ricarica (il simulatore non conta il denaro caricato) e certificato.
+- [ ] riga 442: Cashlogy provata solo con un Connector finto; su una macchina vera vanno confermati il formato delle risposte e il riavvio del Connector.
 
 ## Pagamenti, per il personale
 

@@ -297,7 +297,8 @@ Un ordine già in cucina non si annulla: si incassa.
 - **Chi ha fatto cosa.** Verifica, **Annulla l'ordine** e **Annulla e rimborsa** mandano al
   servizio anche l'operatore della cassa: il suo nome resta nel registro del servizio e negli
   avvisi di rimborso.
-- **Il lettore** ascolta in questa schermata e sulla mappa della sala, non al banco. Un codice che
+- **Il lettore** apre i promemoria in questa schermata e sulla mappa della sala, non al banco (dove
+  vende articoli e [Gratta e Vinci](gratta-e-vinci.md)). Un codice che
   non è un promemoria del kiosk (per esempio il QR di un segnaposto) non fa niente.
 
 ## Vedi anche
