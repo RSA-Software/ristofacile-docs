@@ -467,7 +467,7 @@ aggiornato.*): fai aggiornare il servizio.
 | **Ditta individuale** | Solo per la persona fisica: **SI'** / **NO**. |
 | **Ragione sociale**, **Ragione sociale (seconda riga)** | Il nome della ditta come va in fattura (fino a 45 caratteri per riga). Per una persona fisica che non è ditta individuale le due caselle diventano **Cognome** e **Nome**. |
 | **Partita IVA**, **Codice fiscale** | 11 e 16 caratteri al massimo. La partita IVA è anche l'utente dell'invio allo SdI. |
-| **Regime fiscale** (riquadro **Sede**) | Tocca per scegliere da un elenco (da *RF01 Ordinario* a *RF19 Regime forfettario*). Se manca: *Non impostato: la fattura elettronica non esce*. |
+| **Regime fiscale** (riquadro **Sede**) | Tocca per scegliere da un elenco (da *RF01 Ordinario* a *RF21 Forfetario del Terzo Settore*). *RF21* vale solo dall'11/01/2027: se lo scegli prima, la fattura elettronica non viene inviata. Se manca: *Non impostato: la fattura elettronica non esce*. |
 | **Indirizzo**, **CAP**, **Città**, **Prov.** | La sede legale della ditta, cioè l'indirizzo che va nella fattura elettronica. Nel gestionale Facile sono i campi del domicilio fiscale (linguetta *Domicilio - Titolare* della ditta). CAP di 5 cifre, provincia di 2 lettere. |
 | **Nazione** | *Vuota vale Italia. Fuori dall'Italia la provincia non serve.* |
 | **Salva dati ditta** | Salva sul servizio i dati di tutte le linguette. |
