@@ -170,8 +170,8 @@ l'impianto e servono a scontrino e fattura.
 
 | Elemento | Descrizione |
 |---|---|
-| **Aliquota del coperto** | Tocca per scegliere un'aliquota IVA; *Default della ditta* se non scelta. **Azzera** la toglie. |
-| **Articolo del coperto**, **Articolo dell'abbuono** | Tocca per scegliere un articolo dall'anagrafica (serve se devono muovere il magazzino); *Nessuno* se non scelto. **Azzera** lo toglie. |
+| **Aliquota del coperto** | L'aliquota IVA, scelta con la [ricerca a tendina](articoli.md#la-ricerca-a-tendina); *Default della ditta* se non scelta. Se l'aliquota non c'è, la tendina la crea (**Crea aliquota IVA «…»**, con **Aliquota %** e **Rep. cassa 1-99**). **Azzera** la toglie. |
+| **Articolo del coperto**, **Articolo dell'abbuono** | Un articolo dell'anagrafica, scelto con la [ricerca a tendina](articoli.md#la-ricerca-a-tendina) (serve se devono muovere il magazzino); *Nessuno: riga descrittiva* se non scelto. **Azzera** lo toglie. |
 | *L'importo del coperto e il servizio % si impostano su ogni sala, in Sale e tavoli.* | Promemoria: vedi [Sale e tavoli](sale-e-tavoli.md). |
 | **Salva coperto e abbuono** | Salva le tre scelte sul servizio. Sotto compare *Fattura salvata sull'impianto: coperto con aliquota* (codice)*.* oppure *Fattura salvata sull'impianto: coperto con l'aliquota di default della ditta.* |
 
@@ -467,7 +467,7 @@ aggiornato.*): fai aggiornare il servizio.
 | **Ditta individuale** | Solo per la persona fisica: **SI'** / **NO**. |
 | **Ragione sociale**, **Ragione sociale (seconda riga)** | Il nome della ditta come va in fattura (fino a 45 caratteri per riga). Per una persona fisica che non è ditta individuale le due caselle diventano **Cognome** e **Nome**. |
 | **Partita IVA**, **Codice fiscale** | 11 e 16 caratteri al massimo. La partita IVA è anche l'utente dell'invio allo SdI. |
-| **Regime fiscale** (riquadro **Sede**) | Tocca per scegliere da un elenco (da *RF01 Ordinario* a *RF21 Forfetario del Terzo Settore*). *RF21* vale solo dall'11/01/2027: se lo scegli prima, la fattura elettronica non viene inviata. Se manca: *Non impostato: la fattura elettronica non esce*. |
+| **Regime fiscale** (riquadro **Sede**) | Si sceglie con la [ricerca a tendina](articoli.md#la-ricerca-a-tendina) (da *RF01 Ordinario* a *RF21 Forfetario del Terzo Settore*). *RF21* vale solo dall'11/01/2027: se lo scegli prima, la fattura elettronica non viene inviata. Se manca: *Non impostato: la fattura elettronica non esce*. |
 | **Indirizzo**, **CAP**, **Città**, **Prov.** | La sede legale della ditta, cioè l'indirizzo che va nella fattura elettronica. Nel gestionale Facile sono i campi del domicilio fiscale (linguetta *Domicilio - Titolare* della ditta). CAP di 5 cifre, provincia di 2 lettere. |
 | **Nazione** | *Vuota vale Italia. Fuori dall'Italia la provincia non serve.* |
 | **Salva dati ditta** | Salva sul servizio i dati di tutte le linguette. |
@@ -491,7 +491,7 @@ il socio unico.
 | **Socio unico** | **SI'** / **NO**; compare solo con **Natura** 2. |
 | **In liquidazione** | **SI'** / **NO**: la società è in liquidazione. |
 | **Per la fattura elettronica** | *Tutto a posto: la fattura elettronica può uscire.* oppure, in giallo, l'elenco di cosa manca. |
-| **Registro delle fatture** (riquadro **Fattura**) | Tocca per scegliere il registro (una lettera da **A** a **Z**, poi da **AA** a **ZZ**). *Ogni registro ha la sua numerazione. È il «Registro Fatture» di Facile: cambiarlo qui lo cambia anche lì.* Se il servizio non lo prevede: *Il servizio non lo gestisce ancora*. |
+| **Registro delle fatture** (riquadro **Fattura**) | Il registro, scelto con la [ricerca a tendina](articoli.md#la-ricerca-a-tendina) (una lettera da **A** a **Z**, poi da **AA** a **ZZ**). *Ogni registro ha la sua numerazione. È il «Registro Fatture» di Facile: cambiarlo qui lo cambia anche lì.* Se il servizio non lo prevede: *Il servizio non lo gestisce ancora*. |
 | **Telefono**, **Fax**, **PEC** | I contatti della ditta da scrivere in fattura. |
 | **Cod. dest.** | Il codice destinatario della ditta, 7 caratteri. *PEC e codice destinatario della ditta valgono per i clienti che non hanno né l'uno né l'altro.* |
 | **NORMALE** / **80 COLONNE** (riquadro **Stampa della fattura**) | Come esce la copia della fattura sulla stampante di cassa di questa postazione. **NORMALE**: *Il testo della fattura, come il preconto.* **80 COLONNE**: la fattura impaginata da un modello Crystal da 80 mm. *Vale subito per questa postazione.* |
@@ -526,9 +526,9 @@ servizio di invio delle fatture elettroniche, come la password e il credito degl
 | Elemento | Descrizione |
 |---|---|
 | **Sul consumo nel locale** (riquadro **IVA di somministrazione**) | **SI'** / **NO**. *Acceso, il consumo nel locale esce con questa aliquota, coperto e servizio compresi. Asporto, domicilio e sito tengono quella dell'articolo.* Vedi [IVA di somministrazione](#iva-di-somministrazione). *Per accenderla il «Reparto Cassa» della ditta di Facile deve essere «DA ALIQUOTE IVA».* |
-| **Aliquota di somministrazione** | Tocca per scegliere l'aliquota (di solito l'IVA al 10%); *Nessuna: scegli l'aliquota* se non scelta. Deve avere il reparto della stampante fiscale e una percentuale maggiore di zero. Si salva anche a interruttore spento. |
-| **Registro degli scontrini** (riquadro **Scontrini**) | Tocca per scegliere il registro (da **A** a **Z**, poi da **AA** a **ZZ**). *Ogni registro ha la sua numerazione. È il «Registro Scontrini» di Facile: cambiarlo qui lo cambia anche lì.* |
-| **Deposito della disponibilità** (riquadro **Disponibilità**) | Il deposito di Facile da cui la cassa prende l'esistenza degli articoli gestiti a magazzino che non hanno una riga in [Disponibilità](disponibilita.md#lesistenza-di-magazzino): l'esistenza di quel deposito, tolti l'ordinato dei clienti, l'impegnato e i piatti già partiti in cucina. Di partenza *Quello della ditta* (con il nome del deposito). Non è il deposito attivo della ditta, da cui gli scontrini scaricano: se ne scegli un altro, le vendite della cassa non lo fanno scendere. *A zero l'articolo risulta esaurito solo se in Facile è acceso il blocco delle vendite sotto esistenza.* |
+| **Aliquota di somministrazione** | L'aliquota, scelta con la [ricerca a tendina](articoli.md#la-ricerca-a-tendina) (di solito l'IVA al 10%), che la crea anche se non c'è; *Nessuna: scegli l'aliquota* se non scelta. Deve avere il reparto della stampante fiscale e una percentuale maggiore di zero. Si salva anche a interruttore spento. |
+| **Registro degli scontrini** (riquadro **Scontrini**) | Il registro, scelto con la [ricerca a tendina](articoli.md#la-ricerca-a-tendina) (da **A** a **Z**, poi da **AA** a **ZZ**). *Ogni registro ha la sua numerazione. È il «Registro Scontrini» di Facile: cambiarlo qui lo cambia anche lì.* |
+| **Deposito della disponibilità** (riquadro **Disponibilità**) | Il deposito di Facile da cui la cassa prende l'esistenza degli articoli gestiti a magazzino che non hanno una riga in [Disponibilità](disponibilita.md#lesistenza-di-magazzino), scelto con la [ricerca a tendina](articoli.md#la-ricerca-a-tendina): l'esistenza di quel deposito, tolti l'ordinato dei clienti, l'impegnato e i piatti già partiti in cucina. Di partenza *Quello della ditta* (con il nome del deposito). Non è il deposito attivo della ditta, da cui gli scontrini scaricano: se ne scegli un altro, le vendite della cassa non lo fanno scendere. *A zero l'articolo risulta esaurito solo se in Facile è acceso il blocco delle vendite sotto esistenza.* |
 | **Salva dati ditta** | Salva sul servizio i dati di tutte le linguette. |
 
 #### Posta e SMS

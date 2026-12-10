@@ -1,3 +1,5 @@
 cassa/gratta-e-vinci.png
 cassa/gratta-e-vinci-banco.png
 cassa/gratta-e-vinci-incasso.png
+cassa/articoli-nei-menu.png
+cassa/articoli-scheda.png

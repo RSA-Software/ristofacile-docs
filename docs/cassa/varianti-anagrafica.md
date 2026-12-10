@@ -79,7 +79,7 @@ Tre colonne:
 | **Descrizione \*** | Obbligatoria (es. BEN COTTA). |
 | **Ordine** | La posizione della variante nel gruppo. Per una variante nuova si propone l'ultima più 10. |
 | **Gruppo \*** | Il gruppo a cui appartiene (tendina **Scegli il gruppo**). Cambiandolo, la variante si sposta. |
-| **Si applica a** | Il piatto a cui è legata la variante, scelto con la finestra **Cerca articolo**. **Tutti** la toglie. «Vuoto significa tutti i piatti: e' il caso normale. Si lega a un articolo solo quando quella scelta ha senso su quel piatto e basta.» |
+| **Si applica a** | Il piatto a cui è legata la variante, scelto con la [ricerca a tendina](articoli.md#la-ricerca-a-tendina) (vuota: «Tutti i piatti»). **Tutti** la toglie. «Vuoto significa tutti i piatti: e' il caso normale. Si lega a un articolo solo quando quella scelta ha senso su quel piatto e basta.» |
 | **Categorie al banco** | Le categorie sotto cui la variante compare nella [Vendita al banco](vendita-al-banco.md) (tendina a scelta multipla; **Tutte** le toglie: «Su tutte le categorie»). In Comanda non ha effetto. |
 | **Chiede l'intensità** | «Sotto la variante compaiono i chip poco / molto / extra, e finche' non se ne sceglie uno la comanda non si conferma.» |
 | **Modificatori ammessi** | Solo se la variante chiede l'intensità: quali modificatori propone (es. per «Pomodoro»: più, senza, poco). **Tutti** svuota la scelta: «Tutti i modificatori». |
@@ -94,8 +94,8 @@ la riga di modifica:
 
 | Elemento | Descrizione |
 |---|---|
-| **Listino** | Il listino del prezzo, dalla finestra **Scegli listino**; **Tutti** per tutti i listini. Si sceglie solo su un prezzo nuovo. |
-| **Piatto** | Il piatto a cui vale il prezzo, dalla finestra **Cerca articolo**; **Tutti** per tutti i piatti. Si sceglie solo su un prezzo nuovo. |
+| **Listino** | Il listino del prezzo, dalla [ricerca a tendina](articoli.md#la-ricerca-a-tendina), che crea anche un listino nuovo; **Tutti** per tutti i listini. Si sceglie solo su un prezzo nuovo. |
+| **Piatto** | Il piatto a cui vale il prezzo, dalla [ricerca a tendina](articoli.md#la-ricerca-a-tendina); **Tutti** per tutti i piatti. Si sceglie solo su un prezzo nuovo. |
 | **Prezzo** | In euro. |
 
 Se una variante ha sia un prezzo per tutti i piatti sia uno per un piatto preciso, su quel piatto

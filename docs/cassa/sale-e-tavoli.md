@@ -64,7 +64,7 @@ In alto il nome della sala scelta (o **Scegli una sala**) con il conteggio dei t
 | Elemento | Descrizione |
 |---|---|
 | **Descrizione \*** | Obbligatoria. Il nome della sala (es. SALA PRINCIPALE), in maiuscolo. |
-| **Listino** | Il listino prezzi usato per i tavoli di questa sala. Vuoto vuol dire **Listino di default della ditta**. Si sceglie toccando la casella. |
+| **Listino** | Il listino prezzi usato per i tavoli di questa sala. Vuoto vuol dire **Listino di default della ditta**. Si sceglie con la [ricerca a tendina](articoli.md#la-ricerca-a-tendina); se il listino non c'è, la tendina lo crea (**Crea listino «…»**). |
 | **Coperto (€)** | Prezzo del coperto a persona, proposto all'apertura di ogni tavolo della sala. Zero o più. |
 | **Servizio (%)** | Percentuale di servizio aggiunta al conto dei tavoli della sala, da 0 a 100. |
 | **Sala attiva** | Spenta, la sala non compare più nella scelta della sala in vendita, ma resta qui per poterla riattivare. |
@@ -104,10 +104,6 @@ Il codice della sala è assegnato in automatico (il primo numero libero).
 | **Annulla** | Chiude la scheda senza salvare. |
 | **Elimina sala** / **Elimina tavolo** | Elimina, dopo conferma. Compaiono solo su sale e tavoli già salvati. |
 
-Nella finestra **Scegli listino** cerchi per descrizione o codice nella casella
-**Descrizione o codice listino**, poi tocchi la riga del listino (colonne **DESCRIZIONE** e
-**CODICE**). **Annulla** torna alla scheda senza cambiare nulla.
-
 ## Come si fa
 
 ### Creare una sala con i suoi tavoli
@@ -123,7 +119,7 @@ Nella finestra **Scegli listino** cerchi per descrizione o codice nella casella
 
 1. Seleziona la sala e tocca la matita.
 2. Tocca la casella **Listino**.
-3. Tocca il listino nella finestra **Scegli listino**.
+3. Tocca il listino nella tendina (o scrivi il nome di uno nuovo e tocca **Crea listino «…»**).
 4. Tocca **Salva**.
 
 ### Cambiare l'ordine dei tavoli
@@ -165,8 +161,7 @@ Finché non ordini a mano, i tavoli si vedono in ordine di numero.
 | *Un'altra postazione ha modificato questi dati prima di te: adesso vedi la versione aggiornata, rifai la modifica e salva.* | Sala o tavolo modificati da un'altra cassa nel frattempo. | Rifai la modifica e salva. |
 | *Un'altra postazione ha eliminato questi dati mentre li stavi modificando: non ci sono piu' e non c'e' niente da salvare.* | Sala o tavolo eliminati da un'altra cassa. | Nessuna azione. |
 | *Impossibile caricare le sale.* / *Impossibile caricare i tavoli.* / *Impossibile salvare la sala.* / *Impossibile salvare il tavolo.* / *Impossibile aggiornare i posti.* | Il servizio non risponde o rifiuta l'operazione. | Controlla il collegamento e riprova. |
-| *Impossibile caricare i listini. (…)* | Finestra **Scegli listino**: il servizio non risponde. | Riprova. |
-| *Nessun listino disponibile.* | Non ci sono listini. | — |
+| *Impossibile creare il listino.* | **Crea listino «…»** dalla tendina non è riuscito. | Riprova, o crea il listino in [Tabelle di base](tabelle-di-base.md). |
 
 ## Note
 

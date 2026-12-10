@@ -177,7 +177,7 @@ Due riquadri: **Pagamento alla cassa** e **Scadenza e pesi**.
 
 | Elemento | Descrizione |
 |---|---|
-| **Piatto** | Il piatto di cui vedi gli abbinamenti: il tocco apre l'elenco degli articoli. |
+| **Piatto** | Il piatto di cui vedi gli abbinamenti, scelto con la [ricerca a tendina](articoli.md#la-ricerca-a-tendina) («Scrivi il piatto»). |
 | Elenco degli abbinamenti | *Dopo questo piatto il kiosk propone questi articoli, in quest'ordine (al più 4). Ogni cambio si salva subito.* Senza abbinamenti: *Nessun abbinamento: dopo questo piatto il kiosk propone i consigliati delle categorie che il cliente non ha ancora nel carrello.* |
 
 ### Monitor e Segnaposti
@@ -212,8 +212,8 @@ Due riquadri: **Pagamento alla cassa** e **Scadenza e pesi**.
 | **Carica il logo per il tema chiaro** / **Nessuno** | Carica il logo che usano i kiosk col tema chiaro (*Logo per il tema chiaro caricato: Salva per renderlo effettivo.*), oppure lo toglie (*Logo per il tema chiaro tolto: Salva per renderlo effettivo.*). |
 | Interruttore **Tema chiaro** | Sceglie il tema del locale; vale con **Salva**. |
 | Tocco su una tinta | Scrive il suo colore nel campo **#RRGGBB**. |
-| **Piatto** (Suggerimenti) | Apre l'elenco degli articoli per scegliere il piatto, poi ne legge gli abbinamenti. |
-| **Aggiungi un abbinamento** | Apre l'elenco degli articoli: quello scelto si aggiunge in fondo e si salva subito. |
+| **Piatto** (Suggerimenti) | Apre la tendina degli articoli; scelto il piatto, ne legge gli abbinamenti. |
+| **Aggiungi un abbinamento** | Tendina degli articoli («Scrivi il piatto da proporre»): quello scelto si aggiunge in fondo e si salva subito. |
 | Frecce su / giù, **Togli** (abbinamento) | Spostano o tolgono l'abbinamento; si salva subito: *Abbinamenti salvati: il kiosk li propone dalla prossima lettura del menu.* |
 | **Stampa** (Segnaposti) | Prepara il PDF dei segnaposti scelti, sei per foglio A4, e lo mostra (finestra **Segnaposti dei kiosk**). Il suo **Stampa**, su Windows, apre il PDF con l'app dei PDF del PC, da cui si stampa (vedi [Fatture](fatture.md)). |
 | **Salva** | Salva la configurazione: *Salvato: i kiosk sono accesi.*, *Salvato: i kiosk sono accesi ma in pausa.* oppure *Salvato: i kiosk sono spenti.* |

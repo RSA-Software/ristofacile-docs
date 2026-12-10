@@ -62,7 +62,7 @@ In fondo alla scheda **Elimina regola**, **Annulla** e **Salva**.
 | Elemento | Descrizione |
 |---|---|
 | **Descrizione \*** | Obbligatoria (es. PIZZA MEZZA E MEZZA). È il nome che compare in Comanda. |
-| **Categoria merceologica \*** | Obbligatoria; si sceglie con la finestra **Scegli merceologica**. «E' lei a decidere su quali piatti la regola vale: dev'essere la stessa categoria degli articoli componibili (le Pizze).» |
+| **Categoria merceologica \*** | Obbligatoria; si sceglie con la [ricerca a tendina](articoli.md#la-ricerca-a-tendina), che crea anche una categoria nuova (**Crea merceologica «…»**). «E' lei a decidere su quali piatti la regola vale: dev'essere la stessa categoria degli articoli componibili (le Pizze).» |
 | **Numero di parti** | «2 per una meta' e meta', 3 o piu' per composizioni piu' ampie.» Almeno 2. |
 | **Attiva** | «Una regola spenta resta qui e si puo' riaccendere, ma la fascia COMBINAZIONI della comanda smette di proporla.» |
 
@@ -78,7 +78,7 @@ In fondo alla scheda **Elimina regola**, **Annulla** e **Salva**.
 | Comando | Effetto |
 |---|---|
 | **+ Nuova regola** | Apre una scheda vuota con 2 parti. |
-| Casella **Categoria merceologica \*** | Apre la finestra **Scegli merceologica** (vedi [Articoli](articoli.md)). |
+| Casella **Categoria merceologica \*** | Apre la tendina delle categorie (vedi [La ricerca a tendina](articoli.md#la-ricerca-a-tendina)). |
 | **Salva** | Salva la regola. Spento finché la **Descrizione** è vuota. |
 | **Annulla** | Rimette la scheda com'era; su una regola nuova, chiude la scheda. |
 | **Elimina regola** | Elimina la regola, dopo conferma. |

@@ -57,7 +57,7 @@ gg/mm/aaaa»). In fondo **Elimina voce**, **Annulla** e **Salva**.
 
 | Elemento | Descrizione |
 |---|---|
-| **Articolo \*** | Il piatto, scelto con la finestra **Cerca articolo**. Si sceglie solo su una voce nuova. |
+| **Articolo \*** | Il piatto, scelto con la [ricerca a tendina](articoli.md#la-ricerca-a-tendina) («Scrivi il piatto»). Si sceglie solo su una voce nuova. |
 | **Vale sempre** | «Spento, vale solo per la giornata scelta qui sotto - il giorno dopo il piatto torna ordinabile da solo.» Si sceglie solo su una voce nuova. |
 | **Giorno** | Compare se **Vale sempre** è spento: il giorno di validità. |
 | **Motivo** | Es. «finito il pescato». «Compare in elenco e sulla tessera del piatto esaurito, in cassa e sul palmare: e' quello che il cameriere ripete al tavolo.» Il motivo compare sotto il bollo **ESAURITO** della tessera in Comanda (cassa e palmare tablet) e nella linguetta Menu del palmare; toccando il piatto esaurito in Comanda compare l'avviso con il motivo (*Orata e' esaurito: finito il pescato.*). |
@@ -92,7 +92,7 @@ porzioni mostrati sono quelli della voce che vale.
 | Comando | Effetto |
 |---|---|
 | **+ Nuova voce** | Apre una scheda vuota (stato **Esaurito**, **Vale sempre** acceso). |
-| Casella **Articolo \*** | Apre la finestra **Cerca articolo** (vedi [Articoli](articoli.md)). |
+| Casella **Articolo \*** | Apre la tendina degli articoli (vedi [La ricerca a tendina](articoli.md#la-ricerca-a-tendina)). |
 | **Salva** | Salva la voce. Spento finché non è scelto l'articolo. |
 | **Annulla** | Rimette la scheda com'era; su una voce nuova, chiude la scheda. |
 | **Elimina voce** | Elimina la voce, dopo conferma: il piatto torna disponibile. |

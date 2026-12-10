@@ -74,7 +74,8 @@ In fondo alla scheda: il pulsante per eliminare (**Elimina reparto**, **Elimina 
 |---|---|
 | **Codice \*** | Numero della voce. Proposto il primo libero; alla creazione puoi cambiarlo per allinearlo al gestionale. Dopo il salvataggio non si cambia più. |
 | **Descrizione \*** | Il nome della voce, in maiuscolo (es. CUCINA, BAR). |
-| **Dove si vende** | Solo per le categorie: due pulsanti, **Vendita al banco** e **Ristorante**, accesi o spenti indipendentemente. Al banco conta **Vendita al banco**; in sala si vende ciò che sta nel [Menu](menu.md), e **Ristorante** lo usa il gestionale Facile. Sotto, una frase riassume la scelta (es. *Al banco si vede. In sala si vende cio' che sta nel Menu; il flag Ristorante lo usa il gestionale Facile.* oppure *Al banco questa categoria non compare. In sala si vende cio' che sta nel Menu.*). |
+| **Dove si vede** | Solo per le categorie: due pulsanti, **RistoFacile** e **POS di Facile**, accesi o spenti indipendentemente. **RistoFacile** fa vedere la categoria e i suoi articoli al banco della cassa; **POS di Facile** la fa vedere nella vendita POS del gestionale. In sala si vende ciò che sta nel [Menu](menu.md). Sotto, una frase riassume la scelta (es. *In RistoFacile la categoria e i suoi articoli si vedono al banco; anche la vendita POS di Facile la mostra.* oppure *In RistoFacile questa categoria non compare; la mostra solo la vendita POS di Facile.*). |
+| **Tasto al banco** | Solo per le categorie, in una card accanto ai dati e solo se la categoria si vede da qualche parte: i colori del tasto della categoria, con l'anteprima (nome al centro, senza prezzo). Funziona come sulla [scheda dell'articolo](articoli.md#campi-e-indicatori), senza **Solo l'immagine**; si salva con **Salva**. |
 
 Sotto i campi, una nota ricorda cosa non si tocca da qui: per le categorie, che le altre colonne
 della tabella (sconti per listino, provvigioni) restano invariate; per i reparti, che conviene
@@ -97,7 +98,7 @@ usare lo stesso codice del gestionale.
 |---|---|
 | **Reparti** / **Categorie merceologiche** / **Listini** / **Aliquote IVA** | Cambia la tabella mostrata. |
 | **+ Nuovo reparto** (e simili) | Apre una scheda vuota con il primo codice libero. |
-| **Vendita al banco** / **Ristorante** | Accendono e spengono la vendita della categoria in quel punto. |
+| **RistoFacile** / **POS di Facile** | Accendono e spengono la categoria in quel punto. |
 | **Salva** | Salva la voce. È spento finché la **Descrizione** è vuota. |
 | **Annulla** | Rimette la scheda com'era; su una voce nuova, chiude la scheda. |
 | **Elimina …** | Elimina la voce, dopo conferma. |
@@ -124,12 +125,13 @@ usare lo stesso codice del gestionale.
 I prezzi del nuovo listino si scrivono nella scheda di ogni articolo in [Articoli](articoli.md):
 scegli il listino nella casella **Listino** e scrivi il **Prezzo**.
 
-### Correggere una voce mentre compili un articolo
+### Creare una voce mentre compili un articolo
 
 1. Nella scheda dell'articolo tocca la casella del reparto, della categoria o dell'IVA.
-2. Nell'elenco che si apre tocca la **matita** accanto alla voce.
-3. Si apre questa schermata sulla voce: correggila e tocca **Salva**.
-4. Torna indietro: l'elenco di scelta è già aggiornato.
+2. Scrivi il nome della voce: se non c'è, l'ultima riga della tendina dice **Crea … «…»**.
+3. Tocca quella riga (per l'IVA scrivi anche **Aliquota %** e **Rep. cassa 1-99**, poi **Crea**).
+4. La voce è creata con il primo codice libero e risulta già scelta. Per correggerla, tornerai
+   qui.
 
 ## Controlli e messaggi
 
