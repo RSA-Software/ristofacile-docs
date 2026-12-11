@@ -8,7 +8,7 @@ description: Elenco alfabetico dei messaggi di cassa, palmare, monitor di cucina
 Tutti i messaggi documentati nelle schede, in un elenco solo. Cerca il
 testo comparso a video con il campo di ricerca in alto.
 
-Aggiornato al 2026-12-10 — **869 messaggi**.
+Aggiornato al 2026-12-11 — **869 messaggi**.
 
 !!! note "Come leggere la colonna «Dove»"
 
@@ -173,6 +173,7 @@ Aggiornato al 2026-12-10 — **869 messaggi**.
 | *Hai chiesto l'annullo, ma la macchina aveva gia' concluso il pagamento: l'annullo non l'ha disfatto.* … | Cassa: [Conto](../cassa/conto.md) | L'annullo è arrivato a pagamento concluso. | Il conto si chiude; se il cliente voleva indietro il denaro, restituiscilo a conto chiuso. |
 | *Hai versato 5,00 €: rivolgiti alla cassa con il numero 28.* | Kiosk: [Pagamenti, per il personale](../kiosk/pagamenti.md) | Il rendiresto ha tenuto dei soldi senza completare il pagamento. | Controlla la macchina; in cassa c'è l'avviso da verificare con l'importo. |
 | *I due PIN non coincidono: ricomincia.* | Kiosk: [Configurazione del kiosk](../kiosk/configurazione.md) | Il PIN ripetuto è diverso dal primo. | Scrivi di nuovo il PIN, due volte uguale. |
+| *I due PIN non sono uguali: ricomincia.* | Cassa: [Impostazioni](../cassa/impostazioni.md) | **Controllo**: il PIN di **Ripeti il PIN** è diverso da quello scelto. | Riscrivi il PIN da capo. |
 | *Il backend non ha restituito l'ordine appena aperto.* | Cassa: [Asporto e domicilio](../cassa/asporto.md) | Il servizio non ha restituito l'ordine creato. | Ricarica la schermata e controlla se l'ordine è in coda prima di rifarlo. |
 | *Il backend risponde ma non conosce l'accesso operatori: va aggiornato…* | Palmare: [Accesso](../palmare/accesso.md) | Il servizio del locale è più vecchio dell'app. | Fai aggiornare il servizio: fino ad allora non si entra. |
 | *Il backend risponde ma non conosce l'accesso operatori: va aggiornato a una versione che espone api/v1/risto/accesso. Fino ad allora da qui non si entra.* | Cassa: [Accesso operatore](../cassa/accesso.md) | Il servizio installato è più vecchio della cassa. | Fai aggiornare il servizio RistoFacile. |
@@ -236,7 +237,6 @@ Aggiornato al 2026-12-10 — **869 messaggi**.
 | *Il piatto e' in comanda, ma non e' stato possibile assegnarlo al Conto 2: resta da assegnare.* | Palmare: [Comanda](../palmare/comanda.md) | Su un tavolo diviso il piatto è entrato ma non è stato assegnato al conto. | Assegnalo da **Dividi** nel [Conto](../palmare/conto.md). |
 | *Il piatto e' in comanda, ma queste parti non sono state scritte: …. Aprilo dalla comanda per completarlo, o toglilo e ribattilo.* | Cassa: [Componi la pizza](../cassa/mezza.md) | Il servizio ha accettato la pizza ma non tutte le parti. | Correggi la pizza da **Modifica composizione** o toglila e ribattila. |
 | *Il PIN del titolare non e' ancora stato impostato.* | Cassa: [Impostazioni](../cassa/impostazioni.md) | Il PIN non esiste ancora sul servizio. | Riapri **Controllo** e imposta il PIN. |
-| *Il PIN deve avere almeno 4 cifre.* / *I due PIN non sono uguali.* | Cassa: [Impostazioni](../cassa/impostazioni.md) | **Controllo**: PIN nuovo troppo corto, oppure diverso nelle due caselle. | Riscrivi il PIN. |
 | *Il PIN deve essere un numero da 1 a 8 cifre.* | Cassa: [Operatori](../cassa/operatori.md) | PIN non valido. | Correggi il PIN. |
 | *Il PIN e' obbligatorio: e' quello che questo operatore digita per entrare.* | Cassa: [Operatori](../cassa/operatori.md) | Operatore nuovo, o senza PIN, salvato senza PIN. | Tocca **Digita** e scrivi il PIN. |
 | *Il PIN non puo' cominciare per zero: in archivio e' un numero, quindi "0123" diventerebbe 123 e "000000" varrebbe 0, cioe' nessun PIN.* | Cassa: [Operatori](../cassa/operatori.md) | Il PIN comincia con 0. | Scegli un PIN che non cominci per zero. |

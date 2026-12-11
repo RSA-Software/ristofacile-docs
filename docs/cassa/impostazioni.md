@@ -725,38 +725,49 @@ d'occhio. Il PIN è unico per tutto l'impianto e non è il PIN degli operatori.
 
 **La prima volta: impostare il PIN**
 
-Finché il PIN non esiste il pannello mostra **Imposta il PIN del titolare**: *Il registro raccoglie
-storni, omaggi, sconti, cambi di prezzo, chiusure senza documento e preconti, con chi li ha fatti.
-Si apre solo con questo PIN, uguale per tutto l'impianto: sceglilo tu e non darlo ai dipendenti.*
-Scrivi **Nuovo PIN (almeno 4 cifre)** e **Ripeti il PIN**, poi tocca **Imposta il PIN**: il registro
-si apre e compare *PIN del titolare impostato. Tienilo per te: chi lo conosce vede il registro.*
+Finché il PIN non esiste il pannello mostra, a sinistra, la scheda **Cosa finisce nel registro**
+(storni e righe tolte, omaggi, sconti e abbuoni, prezzi e descrizioni cambiati, conti chiusi senza
+documento o a zero, incassato meno del preconto, tavoli liberati col conto aperto): *Per ognuno: ora,
+tavolo, operatore e dispositivo. Si conserva per 13 mesi. Il PIN è uno solo per tutto l'impianto:
+sceglilo tu e non darlo ai dipendenti.* A destra c'è il tastierino **Scegli il PIN**.
+
+1. Tocca le cifre del PIN (almeno 4): al posto delle cifre compaiono dei pallini. **Cancella**
+   svuota, il tasto con la freccia toglie l'ultima cifra. Sulla cassa con la tastiera puoi anche
+   scriverle e dare Invio.
+2. Tocca **Avanti**: il tastierino diventa **Ripeti il PIN**.
+3. Riscrivi lo stesso PIN e tocca **Imposta il PIN**: il registro si apre e in fondo compare *PIN
+   del titolare impostato. Tienilo per te: chi lo conosce vede il registro.* Se i due PIN non sono
+   uguali i pallini tremano, compare *I due PIN non sono uguali: ricomincia.* e si torna al passo 1.
 
 !!! warning "Controllo sul lavoro dei dipendenti"
 
-    Il pannello lo ricorda: *E' un controllo sul lavoro dei dipendenti: prima di usarlo vanno
-    informati, e in alcuni casi serve un accordo o un'autorizzazione (art. 4 dello Statuto dei
-    lavoratori). Chiedi al tuo consulente.*
+    Il pannello lo ricorda nel riquadro **Prima di usarlo**: *È un controllo sul lavoro dei
+    dipendenti: vanno informati e in alcuni casi serve un accordo o un'autorizzazione (art. 4 dello
+    Statuto dei lavoratori). Chiedi al tuo consulente.*
 
 **Aprire il registro**
 
-Nel riquadro **Registro del titolare** scrivi il **PIN del titolare** e tocca **Apri il registro**.
-Il registro si richiude da solo quando passi a un'altra voce delle Impostazioni o esci dalla
-schermata: chi viene dopo alla cassa non lo trova aperto.
+Nel tastierino **PIN del titolare** tocca le cifre del PIN e poi **Apri il registro**. Con un PIN
+sbagliato i pallini tremano e compare *PIN del titolare sbagliato.* Il registro si richiude da solo
+quando passi a un'altra voce delle Impostazioni o esci dalla schermata (lo dice anche la riga sotto
+il tastierino): chi viene dopo alla cassa non lo trova aperto. Finché è aperto, in alto a destra
+c'è il bollino verde **Aperto**.
 
 **Il registro aperto**
 
 | Elemento | Descrizione |
 |---|---|
-| Frecce ‹ › e periodo | Il giorno mostrato (le frecce passano al giorno prima o dopo, non oltre oggi) oppure il periodo, per esempio *dal 21 ott al 19 nov 2026*. |
-| **Oggi**, **Ieri**, **Ultimi 7 giorni**, **Ultimi 30 giorni** | Scelgono il periodo. |
-| **Anomalie (N)** | Le operazioni **GRAVE** e **DA GUARDARE** del periodo (è la scheda proposta). |
-| **Preconti (N)** / **Preconti (N da guardare)** | I conti per cui è stato stampato il preconto, con *da guardare* quelli incassati per meno del preconto. |
-| **Tutto (N)** | Tutte le operazioni, anche le semplici **NOTA**. |
-| **Tavolo** | Scrivi il numero di un tavolo per vedere solo quello; vuoto (*tutti*) li mostra tutti. |
-| Operatori | In **Anomalie** e **Tutto**: **Tutti** oppure il nome di un operatore, per vedere solo le sue operazioni. |
-| Una riga per operazione | La gravità (**GRAVE**, **DA GUARDARE**, **NOTA**), che cosa è successo (per esempio *Riga stornata dopo il preconto*), il dettaglio (quantità e articolo, oppure *Da € 12,00 a € 8,00*), *Tavolo 5 · sala 1* con chi l'ha fatto e da quale dispositivo, l'importo e l'ora. |
-| Una riga per conto (**Preconti**) | Colonne **Conto**, **Preconto**, **Incassato**, **Differenza**: il tavolo, quando è uscito il preconto (o quanti preconti, e l'ultimo), *Chiuso alle …* oppure *Ancora aperto* con gli operatori, il totale del preconto, l'incassato e la differenza. |
-| Riepilogo in fondo | Per esempio *12 eventi · 3 gravi · valore € 54,00* oppure *8 conti con preconto · 1 incassato meno del preconto · differenza totale € -6,00*. Senza risultati: *Niente da segnalare in questo periodo.* |
+| **Anomalie** | Linguetta con le operazioni **GRAVE** e da guardare del periodo (è quella proposta). Il numero accanto è rosso se c'è almeno un'operazione grave, giallo se ci sono solo operazioni da guardare. |
+| **Preconti** | I conti per cui è stato stampato il preconto. Il numero accanto diventa rosso, per esempio *2 da guardare*, quando qualcuno è stato incassato per meno del preconto. |
+| **Tutto** | Tutte le operazioni, anche le semplici note (per esempio *Descrizione cambiata*). |
+| Frecce ‹ › e periodo | Sulla riga delle linguette: *Oggi*, *Ieri* o il giorno, oppure *Ultimi 7 giorni* con le date. Le frecce spostano il periodo di tutta la sua lunghezza (un giorno, o i sette giorni prima), mai oltre oggi. |
+| **Periodo**: **Oggi**, **Ieri**, **7 giorni**, **30 giorni** | A sinistra, scelgono il periodo; quello mostrato è arancione. |
+| **Tavolo** | Scrivi il numero di un tavolo per vedere solo quello; vuoto (*Tutti*) li mostra tutti. La **X** toglie il filtro. |
+| **Operatore** | In **Anomalie** e **Tutto**: **Tutti** oppure un operatore, con quante operazioni ha nella linguetta. Toccalo per vedere solo le sue. |
+| Tre numeri in alto | In **Anomalie**: quante gravi, quante da guardare e il valore in gioco. In **Tutto**: gravi, da guardare e note. In **Preconti**: conti con preconto, quanti incassati meno del preconto e la differenza sul periodo. |
+| Una riga per operazione | A sinistra una striscia e un simbolo del colore della gravità (rosso grave, giallo da guardare, grigio nota), con l'etichetta **GRAVE** sulle gravi; poi che cosa è successo (per esempio *Riga stornata dopo il preconto*), il dettaglio (quantità e articolo, oppure *Da € 12,00 a € 8,00*), *Tavolo 5 · sala 1* con chi l'ha fatto e da quale dispositivo; a destra l'importo e l'ora. Su più giorni le righe sono raggruppate sotto il giorno, per esempio *IERI · MERCOLEDÌ 10 DICEMBRE*. |
+| Una riga per conto (**Preconti**) | Colonne **Conto**, **Preconto**, **Incassato**, **Differenza**: il tavolo (con l'etichetta *aperto* se il conto non è ancora chiuso), quando è uscito il preconto o quanti preconti e l'ultimo, l'ora di chiusura, gli operatori; il totale del preconto, l'incassato e la differenza. Una differenza in meno è su fondo rosso e la riga ha la striscia rossa; *pari* o una differenza in più sono in verde. |
+| Nessun risultato | *Niente da segnalare in questo periodo.* (o *Nessun evento* / *Nessun preconto in questo periodo.*) con un segno di spunta verde. |
 
 Alcune operazioni che finiscono nel registro, con la loro gravità:
 
@@ -766,9 +777,11 @@ Alcune operazioni che finiscono nel registro, con la loro gravità:
 | **DA GUARDARE** | *Storno di una riga gia' in cucina*, *Riga gia' in cucina tolta*, *Quantita' ridotta su una riga gia' in cucina*, *Omaggio*, *Prezzo cambiato*, *Sconto sul conto*, *Abbuono sul conto*, *Prelievo dalla cassa automatica*, *Reso emesso*, *Scontrino annullato*, *Prelievo dalla cassa* (sulla stampante fiscale) |
 | **NOTA** | *Descrizione cambiata*, *PIN del titolare sbagliato* |
 
-In fondo al registro aperto: **Aggiorna** rilegge il periodo, **Cambia PIN** apre il riquadro
-**Cambia il PIN del titolare** (**Nuovo PIN (almeno 4 cifre)**, **Ripeti il PIN**, **Annulla** /
-**Cambia PIN**), **Chiudi il registro** lo richiude subito (*Registro chiuso.*).
+Nel piede del registro aperto: il tasto con la freccia circolare rilegge il periodo, **Cambia
+PIN** apre sopra il registro lo stesso tastierino (**Nuovo PIN**, poi **Ripeti il PIN**, con
+**Annulla** accanto a **Avanti** / **Cambia PIN**), **Chiudi il registro** lo richiude subito
+(*Registro chiuso.*). In mezzo c'è l'ora dell'ultima lettura, per esempio *Aggiornato alle 22:53*,
+oppure l'esito dell'ultima operazione.
 
 ### Licenza
 
@@ -830,13 +843,14 @@ licenza è bloccata). È descritto nella scheda [Licenza digitale](../introduzio
 | **Salva correzione** (Fine giornata) | Dopo una conferma rilegge gli incassi, rifà la chiusura cassa con fondo e contati nuovi e ristampa il riepilogo sulla stampante di cassa (*Chiusura cassa corretta.*). La chiusura di prima resta nel registro. |
 | **Annulla** (Fine giornata, correzione) | Lascia la correzione e rimette fondo e contati della chiusura salvata. |
 | **Aggiorna** (Fine giornata) | Rilegge dal servizio lo stato del giorno mostrato. La conta già scritta resta. |
-| **Imposta il PIN** (Controllo) | Imposta il primo PIN del titolare e apre il registro. |
+| Cifre, **Cancella**, freccia indietro (tastierino del Controllo) | Scrivono il PIN, lo svuotano, tolgono l'ultima cifra. |
+| **Avanti** / **Imposta il PIN** (Controllo) | Passano a **Ripeti il PIN** / impostano il primo PIN del titolare e aprono il registro. |
 | **Apri il registro** (Controllo) | Apre il registro con il PIN scritto. |
-| **Oggi** / **Ieri** / **Ultimi 7 giorni** / **Ultimi 30 giorni** / frecce ‹ › (Controllo) | Scelgono il periodo del registro. |
-| **Anomalie** / **Preconti** / **Tutto** (Controllo) | Passano da una scheda all'altra del registro. |
+| **Oggi** / **Ieri** / **7 giorni** / **30 giorni** / frecce ‹ › (Controllo) | Scelgono il periodo del registro. |
+| **Anomalie** / **Preconti** / **Tutto** (Controllo) | Passano da una linguetta all'altra del registro. |
 | **Tutti** / nome di un operatore (Controllo) | Mostrano le operazioni di tutti o di un solo operatore. |
-| **Aggiorna** (Controllo) | Rilegge il registro del periodo. |
-| **Cambia PIN** (Controllo) | Apre il riquadro per cambiare il PIN del titolare; lì **Cambia PIN** lo salva, **Annulla** lo chiude. |
+| Freccia circolare (Controllo) | Rilegge il registro del periodo. |
+| **Cambia PIN** (Controllo) | Apre sopra il registro il tastierino per cambiare il PIN del titolare (**Nuovo PIN**, **Ripeti il PIN**); lì **Cambia PIN** lo salva, **Annulla** lo chiude. |
 | **Chiudi il registro** (Controllo) | Richiude il registro: per riaprirlo serve di nuovo il PIN. |
 
 ## Come si fa
@@ -941,8 +955,8 @@ spenta) e tocca di nuovo **Chiudi la giornata**: le fasi già fatte non si ripet
 ### Guardare le anomalie del giorno
 
 1. Tocca **Controllo**.
-2. Scrivi il **PIN del titolare** e tocca **Apri il registro**.
-3. Si apre la scheda **Anomalie**; tocca **Oggi** per vedere la giornata, **Preconti** per i conti
+2. Tocca le cifre del **PIN del titolare** e poi **Apri il registro**.
+3. Si apre la linguetta **Anomalie** sulla giornata di oggi; tocca **Preconti** per i conti
    incassati per meno del preconto.
 4. Quando hai finito tocca **Chiudi il registro**: compare *Registro chiuso.*
 
@@ -1016,7 +1030,7 @@ spenta) e tocca di nuovo **Chiudi la giornata**: le fasi già fatte non si ripet
 | *Chiusura non riuscita:* … (con *Chiusura della giornata non riuscita.*) | Il servizio non ha risposto alla chiusura. | Tocca **Aggiorna** per vedere quali fasi sono fatte, poi riprova. |
 | *Il servizio non ha ancora la fine giornata: va aggiornato.* | Il servizio è di una versione precedente alla fine giornata. | Fai aggiornare il servizio. |
 | *Giornata non letta:* … | Il servizio non ha risposto. | Controlla la **Connessione** e tocca **Aggiorna**. |
-| *Il PIN deve avere almeno 4 cifre.* / *I due PIN non sono uguali.* | **Controllo**: PIN nuovo troppo corto, oppure diverso nelle due caselle. | Riscrivi il PIN. |
+| *I due PIN non sono uguali: ricomincia.* | **Controllo**: il PIN di **Ripeti il PIN** è diverso da quello scelto. | Riscrivi il PIN da capo. |
 | *PIN del titolare sbagliato.* | **Apri il registro** con un PIN sbagliato. Il tentativo finisce nel registro come **NOTA**. | Riscrivi il PIN. |
 | *Troppi PIN sbagliati: riprova fra qualche minuto.* | Troppi PIN sbagliati di fila: il registro si blocca per qualche minuto. | Aspetta e riprova. |
 | *Il PIN del titolare non e' ancora stato impostato.* | Il PIN non esiste ancora sul servizio. | Riapri **Controllo** e imposta il PIN. |
