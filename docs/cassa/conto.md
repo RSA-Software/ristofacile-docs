@@ -161,8 +161,10 @@ fuori dal pannello lo chiudono.
 
 ### Pannello «Addebito in camera»
 
-*Gli ospiti in casa oggi: tocca quello a cui va il conto.* Scrivi nel campo *Numero di camera o
-nome dell'ospite* per filtrare l'elenco e tocca l'ospite. Se chiudi il pannello senza scegliere
+*Gli ospiti in casa oggi: tocca quello a cui va il conto.* Accanto a ogni ospite leggi dove alloggia:
+*Camera 101*, *Piazzola 2* o il nome scelto dall'hotel per il villaggio, per esempio *Bungalow 5*.
+Scrivi nel campo *Numero di camera o nome dell'ospite* per filtrare l'elenco e tocca l'ospite. Una
+piazzola si trova scrivendo *2*, *p 2* o *piazzola 2*. Se chiudi il pannello senza scegliere
 nessuno, il documento torna su **Scontrino**.
 
 ## Come si fa
@@ -401,7 +403,7 @@ Solo con l'hotel collegato ([Impostazioni](impostazioni.md) ▸ **Hotel**) e per
 1. Tocca **Camera**. Si apre l'elenco degli ospiti in casa.
 2. Tocca l'ospite.
 3. Tocca **ADDEBITA IN CAMERA** e conferma con **Addebita**.
-4. L'importo va sul conto della camera; sulla stampante di cassa esce il tagliando da far firmare all'ospite. Torni alla mappa della sala.
+4. L'importo va sul conto della camera o della piazzola; sulla stampante di cassa esce il tagliando da far firmare all'ospite, con il nome dell'alloggio. Torni alla mappa della sala.
 
 ### Chiudere un conto senza documento
 

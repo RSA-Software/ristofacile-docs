@@ -8,7 +8,7 @@ description: Elenco alfabetico dei messaggi di cassa, palmare, monitor di cucina
 Tutti i messaggi documentati nelle schede, in un elenco solo. Cerca il
 testo comparso a video con il campo di ricerca in alto.
 
-Aggiornato al 2026-12-11 — **869 messaggi**.
+Aggiornato al 2026-12-26 — **869 messaggi**.
 
 !!! note "Come leggere la colonna «Dove»"
 

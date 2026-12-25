@@ -124,7 +124,7 @@ Il pulsante di incasso dice cosa succederà: **INCASSA E STAMPA** (scontrino),
 | **Pagato / Residuo / Resto** | Somma dei pagamenti scritti, quanto manca, quanto restituire. |
 | **Documento** | **Scontrino** (predefinito), **Fattura** o **Camera**. |
 | **Scegli il cliente** | Con la fattura: il cliente a cui è intestata (vedi sotto). |
-| **Scegli la camera** | Con l'addebito in camera: l'ospite dell'hotel a cui addebitare. |
+| **Scegli la camera** | Con l'addebito in camera: l'ospite dell'hotel a cui addebitare. Accanto al nome leggi l'alloggio, per esempio *Camera 101* o *Piazzola 2*. |
 | Riga dello stato | In piccolo, sotto la scelta del cliente: i messaggi informativi dell'incasso, al più tre righe. Per esempio la carta autorizzata o da stornare (*Carta da stornare: € … addebitati su questo conto (STAN …)*), *La carta e' GIA' stata addebitata (€ …*…: dice cosa premere per finire l'incasso), *Lo scontrino di questo conto e' GIA' stato emesso*…, *Copia di cortesia della fattura n. … stampata.* Sono gli stessi messaggi della riga di stato del [Conto sulla cassa](../cassa/conto.md). |
 
 Con la **Fattura** si apre la finestra **Cliente della fattura**: cerchi per «P.IVA, codice fiscale o
